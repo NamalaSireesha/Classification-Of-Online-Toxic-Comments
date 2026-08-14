@@ -36,7 +36,7 @@ The system analyzes textual comments, performs text preprocessing and feature ex
 
 The project follows the workflow below:
 
-```text
+~~~text
 Raw Comment Dataset
         ↓
 Data Cleaning
@@ -52,6 +52,7 @@ Machine Learning Model
 Model Evaluation
         ↓
 Toxic / Non-Toxic Classification
+~~~
 
 ---
 
@@ -77,6 +78,7 @@ The raw comments are processed to improve the quality of the textual data. The p
 The processed textual data is converted into numerical features so that Machine Learning algorithms can identify patterns in the comments.
 
 ### 4. Model Training
+
 Machine Learning classification algorithms are trained using the processed and labeled comment dataset.
 
 ### 5. Toxic Comment Classification
@@ -87,10 +89,10 @@ The trained model analyzes a new comment and predicts whether it belongs to the 
 
 The model performance is evaluated using standard classification metrics such as:
 
-- Accuracy
-- Precision
-- Recall
-- F1-Score
+- **Accuracy**
+- **Precision**
+- **Recall**
+- **F1-Score**
 
 ---
 
@@ -106,9 +108,11 @@ The model performance is evaluated using standard classification metrics such as
 | Development Environment | Jupyter Notebook / Google Colab |
 | Version Control | Git, GitHub |
 
+---
+
 ## 📂 Project Structure
 
-```text
+~~~text
 Intelligent-Toxic-Comment-Detection/
 │
 ├── dataset/
@@ -120,12 +124,40 @@ Intelligent-Toxic-Comment-Detection/
 ├── README.md
 │
 └── requirements.txt
+~~~
+
+---
 
 ## 📊 Results
 
 The developed Machine Learning model is capable of analyzing online comments and classifying them based on their toxicity.
 
 The model performance is evaluated using standard classification metrics such as **Accuracy, Precision, Recall, and F1-Score**.
+
+> Add your actual model accuracy and other results here if available.
+
+Example:
+
+~~~text
+Model Accuracy: XX%
+Precision: XX%
+Recall: XX%
+F1-Score: XX%
+~~~
+
+---
+
+## 💻 Sample Prediction
+
+~~~text
+Input:
+"You are a terrible person."
+
+Output:
+Toxic Comment
+~~~
+
+---
 
 ## 🚀 Future Enhancements
 
