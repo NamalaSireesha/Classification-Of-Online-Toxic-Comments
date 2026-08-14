@@ -53,6 +53,8 @@ Model Evaluation
         ↓
 Toxic / Non-Toxic Classification
 
+---
+
 ## 🛠️ Methodology
 
 ### 1. Data Collection
